@@ -1,0 +1,15 @@
+# 排除原始文档源文件（体积太大）
+references/sources/
+
+# 排除开发文件
+.git/
+.gitignore
+node_modules/
+*.tgz
+
+# 排除图片等大文件
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp

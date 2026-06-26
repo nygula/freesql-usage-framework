@@ -1,0 +1,44 @@
+{
+  "name": "claude-skill-freesql",
+  "version": "1.0.0",
+  "description": "FreeSql 使用规范 Skill for Claude Code - 基于 128 篇官方文档提炼",
+  "main": "install.js",
+  "bin": {
+    "claude-skill-freesql": "install.js",
+    "install-freesql-skill": "install.js"
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "files": [
+    "SKILL.md",
+    "install.js",
+    "README.md",
+    "LICENSE",
+    "scripts/",
+    "references/research/"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "freesql",
+    "orm",
+    "dotnet",
+    "c-sharp",
+    "database"
+  ],
+  "author": "nygula",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nygula/freesql-usage-framework.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nygula/freesql-usage-framework/issues"
+  },
+  "homepage": "https://github.com/nygula/freesql-usage-framework#readme"
+}
